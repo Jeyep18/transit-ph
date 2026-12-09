@@ -47,7 +47,7 @@ cd backend
 python -m venv venv
 venv\Scripts\activate          # macOS/Linux: source venv/bin/activate
 pip install -r requirements.txt
-# Create a PostgreSQL database and put its credentials in backend/core/.env (see docs/BACKEND-GUIDE.md)
+# Create a PostgreSQL database and copy backend/core/.env.example to backend/core/.env and fill it in
 python manage.py migrate
 python manage.py seed_data      # sample routes, stations and fares
 python manage.py runserver      # http://localhost:8000
